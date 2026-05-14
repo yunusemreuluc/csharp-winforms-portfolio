@@ -1,0 +1,11 @@
+C:\Users\Yunus Uluç\source\repos\MatematikHesaplamaları\MatematikHesaplamaları\bin\Debug\MatematikHesaplamaları.exe.config
+C:\Users\Yunus Uluç\source\repos\MatematikHesaplamaları\MatematikHesaplamaları\bin\Debug\MatematikHesaplamaları.exe
+C:\Users\Yunus Uluç\source\repos\MatematikHesaplamaları\MatematikHesaplamaları\bin\Debug\MatematikHesaplamaları.pdb
+C:\Users\Yunus Uluç\source\repos\MatematikHesaplamaları\MatematikHesaplamaları\obj\Debug\MatematikHesaplamaları.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\MatematikHesaplamaları\MatematikHesaplamaları\obj\Debug\MatematikHesaplamaları.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\MatematikHesaplamaları\MatematikHesaplamaları\obj\Debug\MatematikHesaplamaları.Form1.resources
+C:\Users\Yunus Uluç\source\repos\MatematikHesaplamaları\MatematikHesaplamaları\obj\Debug\MatematikHesaplamaları.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\MatematikHesaplamaları\MatematikHesaplamaları\obj\Debug\MatematikHesaplamaları.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\MatematikHesaplamaları\MatematikHesaplamaları\obj\Debug\MatematikHesaplamaları.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\MatematikHesaplamaları\MatematikHesaplamaları\obj\Debug\MatematikHesaplamaları.exe
+C:\Users\Yunus Uluç\source\repos\MatematikHesaplamaları\MatematikHesaplamaları\obj\Debug\MatematikHesaplamaları.pdb

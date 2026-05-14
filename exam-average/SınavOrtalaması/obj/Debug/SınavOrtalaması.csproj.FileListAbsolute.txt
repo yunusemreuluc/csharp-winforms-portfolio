@@ -1,0 +1,11 @@
+C:\Users\Yunus Uluç\source\repos\SınavOrtalaması\SınavOrtalaması\bin\Debug\SınavOrtalaması.exe.config
+C:\Users\Yunus Uluç\source\repos\SınavOrtalaması\SınavOrtalaması\bin\Debug\SınavOrtalaması.exe
+C:\Users\Yunus Uluç\source\repos\SınavOrtalaması\SınavOrtalaması\bin\Debug\SınavOrtalaması.pdb
+C:\Users\Yunus Uluç\source\repos\SınavOrtalaması\SınavOrtalaması\obj\Debug\SınavOrtalaması.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\SınavOrtalaması\SınavOrtalaması\obj\Debug\SınavOrtalaması.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\SınavOrtalaması\SınavOrtalaması\obj\Debug\SınavOrtalaması.Form1.resources
+C:\Users\Yunus Uluç\source\repos\SınavOrtalaması\SınavOrtalaması\obj\Debug\SınavOrtalaması.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\SınavOrtalaması\SınavOrtalaması\obj\Debug\SınavOrtalaması.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\SınavOrtalaması\SınavOrtalaması\obj\Debug\SınavOrtalaması.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\SınavOrtalaması\SınavOrtalaması\obj\Debug\SınavOrtalaması.exe
+C:\Users\Yunus Uluç\source\repos\SınavOrtalaması\SınavOrtalaması\obj\Debug\SınavOrtalaması.pdb

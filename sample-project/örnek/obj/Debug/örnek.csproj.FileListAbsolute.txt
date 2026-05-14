@@ -1,0 +1,11 @@
+C:\Users\Yunus Uluç\source\repos\örnek\örnek\bin\Debug\örnek.exe.config
+C:\Users\Yunus Uluç\source\repos\örnek\örnek\bin\Debug\örnek.exe
+C:\Users\Yunus Uluç\source\repos\örnek\örnek\bin\Debug\örnek.pdb
+C:\Users\Yunus Uluç\source\repos\örnek\örnek\obj\Debug\örnek.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\örnek\örnek\obj\Debug\örnek.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\örnek\örnek\obj\Debug\örnek.Form1.resources
+C:\Users\Yunus Uluç\source\repos\örnek\örnek\obj\Debug\örnek.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\örnek\örnek\obj\Debug\örnek.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\örnek\örnek\obj\Debug\örnek.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\örnek\örnek\obj\Debug\örnek.exe
+C:\Users\Yunus Uluç\source\repos\örnek\örnek\obj\Debug\örnek.pdb

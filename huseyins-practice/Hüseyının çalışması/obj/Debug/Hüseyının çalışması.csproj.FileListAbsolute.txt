@@ -1,0 +1,11 @@
+C:\Users\Yunus Uluç\source\repos\Hüseyının çalışması\Hüseyının çalışması\bin\Debug\Hüseyının çalışması.exe.config
+C:\Users\Yunus Uluç\source\repos\Hüseyının çalışması\Hüseyının çalışması\bin\Debug\Hüseyının çalışması.exe
+C:\Users\Yunus Uluç\source\repos\Hüseyının çalışması\Hüseyının çalışması\bin\Debug\Hüseyının çalışması.pdb
+C:\Users\Yunus Uluç\source\repos\Hüseyının çalışması\Hüseyının çalışması\obj\Debug\Hüseyının çalışması.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\Hüseyının çalışması\Hüseyının çalışması\obj\Debug\Hüseyının çalışması.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\Hüseyının çalışması\Hüseyının çalışması\obj\Debug\Hüseyının_çalışması.form1.resources
+C:\Users\Yunus Uluç\source\repos\Hüseyının çalışması\Hüseyının çalışması\obj\Debug\Hüseyının_çalışması.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\Hüseyının çalışması\Hüseyının çalışması\obj\Debug\Hüseyının çalışması.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\Hüseyının çalışması\Hüseyının çalışması\obj\Debug\Hüseyının çalışması.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\Hüseyının çalışması\Hüseyının çalışması\obj\Debug\Hüseyının çalışması.exe
+C:\Users\Yunus Uluç\source\repos\Hüseyının çalışması\Hüseyının çalışması\obj\Debug\Hüseyının çalışması.pdb

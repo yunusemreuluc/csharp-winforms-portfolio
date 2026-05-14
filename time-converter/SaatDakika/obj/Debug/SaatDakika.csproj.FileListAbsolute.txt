@@ -1,0 +1,11 @@
+C:\Users\Yunus Uluç\source\repos\SaatDakika\SaatDakika\bin\Debug\SaatDakika.exe.config
+C:\Users\Yunus Uluç\source\repos\SaatDakika\SaatDakika\bin\Debug\SaatDakika.exe
+C:\Users\Yunus Uluç\source\repos\SaatDakika\SaatDakika\bin\Debug\SaatDakika.pdb
+C:\Users\Yunus Uluç\source\repos\SaatDakika\SaatDakika\obj\Debug\SaatDakika.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\SaatDakika\SaatDakika\obj\Debug\SaatDakika.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\SaatDakika\SaatDakika\obj\Debug\SaatDakika.Form1.resources
+C:\Users\Yunus Uluç\source\repos\SaatDakika\SaatDakika\obj\Debug\SaatDakika.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\SaatDakika\SaatDakika\obj\Debug\SaatDakika.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\SaatDakika\SaatDakika\obj\Debug\SaatDakika.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\SaatDakika\SaatDakika\obj\Debug\SaatDakika.exe
+C:\Users\Yunus Uluç\source\repos\SaatDakika\SaatDakika\obj\Debug\SaatDakika.pdb

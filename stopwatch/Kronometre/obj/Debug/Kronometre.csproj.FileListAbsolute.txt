@@ -1,0 +1,12 @@
+C:\Users\Yunus Uluç\source\repos\Kronometre\Kronometre\bin\Debug\Kronometre.exe.config
+C:\Users\Yunus Uluç\source\repos\Kronometre\Kronometre\bin\Debug\Kronometre.exe
+C:\Users\Yunus Uluç\source\repos\Kronometre\Kronometre\bin\Debug\Kronometre.pdb
+C:\Users\Yunus Uluç\source\repos\Kronometre\Kronometre\obj\Debug\Kronometre.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\Kronometre\Kronometre\obj\Debug\Kronometre.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\Kronometre\Kronometre\obj\Debug\Kronometre.Form1.resources
+C:\Users\Yunus Uluç\source\repos\Kronometre\Kronometre\obj\Debug\Kronometre.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\Kronometre\Kronometre\obj\Debug\Kronometre.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\Kronometre\Kronometre\obj\Debug\Kronometre.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\Kronometre\Kronometre\obj\Debug\Kronometre.exe
+C:\Users\Yunus Uluç\source\repos\Kronometre\Kronometre\obj\Debug\Kronometre.pdb
+C:\PROGRAMLARIM\repos\Kronometre\Kronometre\obj\Debug\Kronometre.pdb

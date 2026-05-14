@@ -1,0 +1,11 @@
+C:\Users\Yunus Uluç\source\repos\random\random\bin\Debug\random.exe.config
+C:\Users\Yunus Uluç\source\repos\random\random\bin\Debug\random.exe
+C:\Users\Yunus Uluç\source\repos\random\random\bin\Debug\random.pdb
+C:\Users\Yunus Uluç\source\repos\random\random\obj\Debug\random.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\random\random\obj\Debug\random.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\random\random\obj\Debug\random.Form1.resources
+C:\Users\Yunus Uluç\source\repos\random\random\obj\Debug\random.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\random\random\obj\Debug\random.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\random\random\obj\Debug\random.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\random\random\obj\Debug\random.exe
+C:\Users\Yunus Uluç\source\repos\random\random\obj\Debug\random.pdb

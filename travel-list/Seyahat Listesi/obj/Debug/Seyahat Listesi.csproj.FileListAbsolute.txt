@@ -1,0 +1,12 @@
+C:\Users\Yunus Uluç\source\repos\Seyahat Listesi\Seyahat Listesi\obj\Debug\Seyahat Listesi.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\Seyahat Listesi\Seyahat Listesi\obj\Debug\Seyahat Listesi.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\Seyahat Listesi\Seyahat Listesi\obj\Debug\Seyahat_Listesi.Form1.resources
+C:\Users\Yunus Uluç\source\repos\Seyahat Listesi\Seyahat Listesi\obj\Debug\Seyahat_Listesi.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\Seyahat Listesi\Seyahat Listesi\obj\Debug\Seyahat Listesi.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\Seyahat Listesi\Seyahat Listesi\obj\Debug\Seyahat Listesi.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\Seyahat Listesi\Seyahat Listesi\bin\Debug\Seyahat Listesi.exe.config
+C:\Users\Yunus Uluç\source\repos\Seyahat Listesi\Seyahat Listesi\bin\Debug\Seyahat Listesi.exe
+C:\Users\Yunus Uluç\source\repos\Seyahat Listesi\Seyahat Listesi\bin\Debug\Seyahat Listesi.pdb
+C:\Users\Yunus Uluç\source\repos\Seyahat Listesi\Seyahat Listesi\obj\Debug\Seyahat Listesi.exe
+C:\Users\Yunus Uluç\source\repos\Seyahat Listesi\Seyahat Listesi\obj\Debug\Seyahat Listesi.pdb
+C:\Users\Yunus Uluç\source\repos\Seyahat Listesi\Seyahat Listesi\obj\Debug\Seyahat_Listesi.Form2.resources

@@ -1,0 +1,11 @@
+C:\Users\Yunus Uluç\source\repos\sayaç\sayaç\bin\Debug\sayaç.exe.config
+C:\Users\Yunus Uluç\source\repos\sayaç\sayaç\bin\Debug\sayaç.exe
+C:\Users\Yunus Uluç\source\repos\sayaç\sayaç\bin\Debug\sayaç.pdb
+C:\Users\Yunus Uluç\source\repos\sayaç\sayaç\obj\Debug\sayaç.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\sayaç\sayaç\obj\Debug\sayaç.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\sayaç\sayaç\obj\Debug\sayaç.Form1.resources
+C:\Users\Yunus Uluç\source\repos\sayaç\sayaç\obj\Debug\sayaç.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\sayaç\sayaç\obj\Debug\sayaç.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\sayaç\sayaç\obj\Debug\sayaç.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\sayaç\sayaç\obj\Debug\sayaç.exe
+C:\Users\Yunus Uluç\source\repos\sayaç\sayaç\obj\Debug\sayaç.pdb

@@ -1,0 +1,11 @@
+C:\Users\Yunus Uluç\source\repos\MenuStrıp\MenuStrıp\bin\Debug\MenuStrıp.exe.config
+C:\Users\Yunus Uluç\source\repos\MenuStrıp\MenuStrıp\bin\Debug\MenuStrıp.exe
+C:\Users\Yunus Uluç\source\repos\MenuStrıp\MenuStrıp\bin\Debug\MenuStrıp.pdb
+C:\Users\Yunus Uluç\source\repos\MenuStrıp\MenuStrıp\obj\Debug\MenuStrıp.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\MenuStrıp\MenuStrıp\obj\Debug\MenuStrıp.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\MenuStrıp\MenuStrıp\obj\Debug\MenuStrıp.Form1.resources
+C:\Users\Yunus Uluç\source\repos\MenuStrıp\MenuStrıp\obj\Debug\MenuStrıp.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\MenuStrıp\MenuStrıp\obj\Debug\MenuStrıp.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\MenuStrıp\MenuStrıp\obj\Debug\MenuStrıp.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\MenuStrıp\MenuStrıp\obj\Debug\MenuStrıp.exe
+C:\Users\Yunus Uluç\source\repos\MenuStrıp\MenuStrıp\obj\Debug\MenuStrıp.pdb

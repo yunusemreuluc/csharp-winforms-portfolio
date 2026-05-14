@@ -1,0 +1,11 @@
+C:\Users\Yunus Uluç\source\repos\SayaçTimer\SayaçTimer\bin\Debug\SayaçTimer.exe.config
+C:\Users\Yunus Uluç\source\repos\SayaçTimer\SayaçTimer\bin\Debug\SayaçTimer.exe
+C:\Users\Yunus Uluç\source\repos\SayaçTimer\SayaçTimer\bin\Debug\SayaçTimer.pdb
+C:\Users\Yunus Uluç\source\repos\SayaçTimer\SayaçTimer\obj\Debug\SayaçTimer.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\SayaçTimer\SayaçTimer\obj\Debug\SayaçTimer.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\SayaçTimer\SayaçTimer\obj\Debug\SayaçTimer.Form1.resources
+C:\Users\Yunus Uluç\source\repos\SayaçTimer\SayaçTimer\obj\Debug\SayaçTimer.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\SayaçTimer\SayaçTimer\obj\Debug\SayaçTimer.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\SayaçTimer\SayaçTimer\obj\Debug\SayaçTimer.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\SayaçTimer\SayaçTimer\obj\Debug\SayaçTimer.exe
+C:\Users\Yunus Uluç\source\repos\SayaçTimer\SayaçTimer\obj\Debug\SayaçTimer.pdb

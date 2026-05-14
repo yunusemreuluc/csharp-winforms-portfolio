@@ -1,0 +1,21 @@
+C:\Users\Yunus Uluç\source\repos\Hesap makinesi\Hesap makinesi\bin\Debug\Hesap makinesi.exe.config
+C:\Users\Yunus Uluç\source\repos\Hesap makinesi\Hesap makinesi\bin\Debug\Hesap makinesi.exe
+C:\Users\Yunus Uluç\source\repos\Hesap makinesi\Hesap makinesi\bin\Debug\Hesap makinesi.pdb
+C:\Users\Yunus Uluç\source\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap makinesi.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap makinesi.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap_makinesi.Form1.resources
+C:\Users\Yunus Uluç\source\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap_makinesi.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap makinesi.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap makinesi.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap makinesi.exe
+C:\Users\Yunus Uluç\source\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap makinesi.pdb
+C:\PROGRAMLARIM\repos\Hesap makinesi\Hesap makinesi\bin\Debug\Hesap makinesi.exe.config
+C:\PROGRAMLARIM\repos\Hesap makinesi\Hesap makinesi\bin\Debug\Hesap makinesi.exe
+C:\PROGRAMLARIM\repos\Hesap makinesi\Hesap makinesi\bin\Debug\Hesap makinesi.pdb
+C:\PROGRAMLARIM\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap makinesi.csproj.AssemblyReference.cache
+C:\PROGRAMLARIM\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap_makinesi.Form1.resources
+C:\PROGRAMLARIM\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap_makinesi.Properties.Resources.resources
+C:\PROGRAMLARIM\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap makinesi.csproj.GenerateResource.cache
+C:\PROGRAMLARIM\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap makinesi.csproj.CoreCompileInputs.cache
+C:\PROGRAMLARIM\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap makinesi.exe
+C:\PROGRAMLARIM\repos\Hesap makinesi\Hesap makinesi\obj\Debug\Hesap makinesi.pdb

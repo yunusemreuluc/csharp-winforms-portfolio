@@ -1,0 +1,16 @@
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\bin\Debug\Radyo CSharp Örnek.exe.config
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\bin\Debug\Radyo CSharp Örnek.exe
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\bin\Debug\Radyo CSharp Örnek.pdb
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\bin\Debug\Interop.WMPLib.dll
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\obj\Debug\Radyo CSharp Örnek.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\obj\Debug\Radyo CSharp Örnek.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\obj\Debug\Interop.WMPLib.dll
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\obj\Debug\Radyo CSharp Örnek.csproj.ResolveComReference.cache
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\obj\Debug\Radyo_CSharp_Örnek.Form1.resources
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\obj\Debug\Radyo_CSharp_Örnek.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\obj\Debug\Radyo CSharp Örnek.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\obj\Debug\Radyo CSharp Örnek.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\obj\Debug\Radyo CSharp Örnek.exe
+C:\Users\Yunus Uluç\source\repos\Radyo CSharp Örnek\Radyo CSharp Örnek\obj\Debug\Radyo CSharp Örnek.pdb

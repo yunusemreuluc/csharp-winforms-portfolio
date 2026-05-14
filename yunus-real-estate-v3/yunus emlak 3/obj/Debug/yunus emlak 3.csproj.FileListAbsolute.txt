@@ -1,0 +1,33 @@
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\bin\Debug\yunus emlak 3.exe.config
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\bin\Debug\yunus emlak 3.exe
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\bin\Debug\yunus emlak 3.pdb
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus emlak 3.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus emlak 3.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus emlak 3.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus emlak 3.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus emlak 3.exe
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus emlak 3.pdb
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.kayıtol.resources
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.panel.resources
+D:\yunus emlak 3\yunus emlak 3\bin\Debug\yunus emlak 3.exe.config
+D:\yunus emlak 3\yunus emlak 3\bin\Debug\yunus emlak 3.exe
+D:\yunus emlak 3\yunus emlak 3\bin\Debug\yunus emlak 3.pdb
+D:\yunus emlak 3\yunus emlak 3\obj\Debug\yunus emlak 3.csproj.AssemblyReference.cache
+D:\yunus emlak 3\yunus emlak 3\obj\Debug\yunus emlak 3.csproj.SuggestedBindingRedirects.cache
+D:\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.Form1.resources
+D:\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.kayıtol.resources
+D:\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.panel.resources
+D:\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.Properties.Resources.resources
+D:\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.İlanekle.resources
+D:\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.İlanlarım.resources
+D:\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.İlanyp.resources
+D:\yunus emlak 3\yunus emlak 3\obj\Debug\yunus emlak 3.csproj.GenerateResource.cache
+D:\yunus emlak 3\yunus emlak 3\obj\Debug\yunus emlak 3.csproj.CoreCompileInputs.cache
+D:\yunus emlak 3\yunus emlak 3\obj\Debug\yunus emlak 3.exe
+D:\yunus emlak 3\yunus emlak 3\obj\Debug\yunus emlak 3.pdb
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.İlamlarım.resources
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.AnaSayfa.resources
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.İlanlar.resources
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.UserControl1.resources
+C:\Users\Yunus Uluç\source\repos\yunus emlak 3\yunus emlak 3\obj\Debug\yunus_emlak_3.Giriş.resources

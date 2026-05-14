@@ -1,0 +1,17 @@
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\bin\Debug\RamdomLig.exe.config
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\bin\Debug\RamdomLig.exe
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\bin\Debug\RamdomLig.pdb
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\obj\Debug\RamdomLig.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\obj\Debug\RamdomLig.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\obj\Debug\RamdomLig.Form1.resources
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\obj\Debug\RamdomLig.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\obj\Debug\RamdomLig.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\obj\Debug\RamdomLig.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\obj\Debug\RamdomLig.exe
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\obj\Debug\RamdomLig.pdb
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\obj\Debug\RamdomLig.Form2.resources
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\bin\Debug\Interop.WMPLib.dll
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\obj\Debug\Interop.WMPLib.dll
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\Yunus Uluç\source\repos\RamdomLig\RamdomLig\obj\Debug\RamdomLig.csproj.ResolveComReference.cache

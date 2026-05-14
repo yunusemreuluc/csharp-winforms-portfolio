@@ -1,0 +1,11 @@
+C:\Users\Yunus Uluç\source\repos\forDöngüleri\forDöngüleri\bin\Debug\forDöngüleri.exe.config
+C:\Users\Yunus Uluç\source\repos\forDöngüleri\forDöngüleri\bin\Debug\forDöngüleri.exe
+C:\Users\Yunus Uluç\source\repos\forDöngüleri\forDöngüleri\bin\Debug\forDöngüleri.pdb
+C:\Users\Yunus Uluç\source\repos\forDöngüleri\forDöngüleri\obj\Debug\forDöngüleri.csproj.AssemblyReference.cache
+C:\Users\Yunus Uluç\source\repos\forDöngüleri\forDöngüleri\obj\Debug\forDöngüleri.csproj.SuggestedBindingRedirects.cache
+C:\Users\Yunus Uluç\source\repos\forDöngüleri\forDöngüleri\obj\Debug\forDöngüleri.Form1.resources
+C:\Users\Yunus Uluç\source\repos\forDöngüleri\forDöngüleri\obj\Debug\forDöngüleri.Properties.Resources.resources
+C:\Users\Yunus Uluç\source\repos\forDöngüleri\forDöngüleri\obj\Debug\forDöngüleri.csproj.GenerateResource.cache
+C:\Users\Yunus Uluç\source\repos\forDöngüleri\forDöngüleri\obj\Debug\forDöngüleri.csproj.CoreCompileInputs.cache
+C:\Users\Yunus Uluç\source\repos\forDöngüleri\forDöngüleri\obj\Debug\forDöngüleri.exe
+C:\Users\Yunus Uluç\source\repos\forDöngüleri\forDöngüleri\obj\Debug\forDöngüleri.pdb
